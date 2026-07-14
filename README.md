@@ -2,14 +2,6 @@
 
 SmartTutor is a Java JSP/Servlet tutoring platform for managing tutoring subjects, tutors, student bookings, and payment records.
 
-This repaired version includes:
-
-- A cleaned project structure
-- Consistent UI styling across all pages
-- Fixed file-based data handling without hardcoded Windows paths
-- Working student, tutor, and admin flows
-- Ready-to-use demo data for subjects, teachers, bookings, and payments
-
 ## Features
 
 - Student registration and login
@@ -72,15 +64,6 @@ The project uses simple text files inside `src/main/webapp/WEB-INF/`:
 - `subjects.txt`
 - `bookings.txt`
 - `payments.txt`
-
-## What Was Fixed
-
-- Removed broken IDE and Tomcat runtime files from the deliverable
-- Fixed missing pages and broken links
-- Rebuilt the page styling into one shared theme
-- Replaced hardcoded absolute file paths with relative storage handling
-- Cleaned and standardized the data used by the project
-- Added realistic demo users, tutors, subjects, bookings, and payments
 
 ## Run
 
