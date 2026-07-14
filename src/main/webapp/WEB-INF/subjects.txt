@@ -1,0 +1,7 @@
+Mathematics, subject-math.jpg, Grade 10, Science, amara@smarttutor.com, Algebra Foundations, 2500.0, Linear Equations, 2700.0, Geometry Essentials, 2600.0
+Advanced Mathematics, subject-math.jpg, Grade 12, Science, amara@smarttutor.com, Functions and Graphs, 3200.0, Calculus Basics, 3500.0, Statistics Revision, 3000.0
+Physics, subject-science.jpg, Grade 11, Science, nethmi@smarttutor.com, Forces and Motion, 2800.0, Electricity and Circuits, 3000.0, Wave Behaviour, 2950.0
+Chemistry, subject-science.jpg, Grade 12, Science, lakshan@smarttutor.com, Atomic Structure, 2900.0, Chemical Bonding, 3100.0, Organic Chemistry Basics, 3300.0
+English Literature, subject-english.jpg, Grade 11, Arts, sadee@smarttutor.com, Poetry Analysis, 2400.0, Drama Studies, 2600.0, Essay Writing Lab, 2500.0
+Accounting, subject-coding.jpg, Grade 12, Commerce, dinuka@smarttutor.com, Double Entry Principles, 2800.0, Ledger Practice, 2900.0, Financial Statements, 3200.0
+ICT, subject-coding.jpg, Grade 11, Technology, imasha@smarttutor.com, Digital Systems, 2700.0, Web Basics, 3000.0, Programming Logic, 3300.0

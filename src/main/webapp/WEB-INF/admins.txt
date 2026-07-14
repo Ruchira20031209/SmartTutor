@@ -1,0 +1,2 @@
+admin,Admin@12345!,admin@smarttutor.com,admin
+coordinator,Manage@12345!,coordinator@smarttutor.com,admin

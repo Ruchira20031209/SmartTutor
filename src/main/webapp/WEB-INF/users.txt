@@ -1,0 +1,4 @@
+kavindu.s,Student@12345!,kavindu@student.com,student
+rashmi.p,Student@12345!,rashmi@student.com,student
+ashen.d,Student@12345!,ashen@student.com,student
+nethara.m,Student@12345!,nethara@student.com,student

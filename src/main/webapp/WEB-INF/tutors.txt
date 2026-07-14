@@ -1,0 +1,6 @@
+amara.silva,Teach@12345!,amara@smarttutor.com,tutor,Mathematics
+nethmi.perera,Teach@12345!,nethmi@smarttutor.com,tutor,Physics
+lakshan.jay,Teach@12345!,lakshan@smarttutor.com,tutor,Chemistry
+sadee.kumari,Teach@12345!,sadee@smarttutor.com,tutor,English Literature
+dinuka.fernando,Teach@12345!,dinuka@smarttutor.com,tutor,Accounting
+imasha.raj,Teach@12345!,imasha@smarttutor.com,tutor,ICT
